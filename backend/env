@@ -1,0 +1,8 @@
+# Server Settings
+HOST=0.0.0.0
+PORT=8000
+
+# TURN Server (Replace with actual credentials in production)
+TURN_SERVER_URL=turn:global.turn.twilio.com:3478
+TURN_USERNAME=example_username
+TURN_PASSWORD=example_credential
